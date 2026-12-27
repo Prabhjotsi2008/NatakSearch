@@ -19,7 +19,7 @@ function App() {
   return (
     <ThemeProvider value={{theme,setTheme}}>
       <div className='w-full h-screen bg-slate-100 dark:bg-slate-950 text-center px-4 md:px-20 lg:px-36 xl:px-64'>
-        <div className='md:border-x-2 md:border-slate-300 md:dark:border-slate-800 w-full h-screen md:px-4 flex flex-col'>
+        <div className='md:border-x-2 md:border-slate-300 md:dark:border-slate-800 w-full h-screen md:px-4 flex flex-col text-slate-700 dark:text-slate-100'>
         <Header/>
         <div className='h-full'><Home/></div>
         <Footer/>

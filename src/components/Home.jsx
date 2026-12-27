@@ -1,11 +1,12 @@
 import lightHeroImg from '../assets/natak_search_hero_light.png'
 import darkHeroImg from '../assets/natak_search_hero_dark.png'
 import { useTheme } from '../contexts/themeContext'
+import InputCont from './InputCont';
 
 function Home() {
   const {theme} = useTheme();
   return (
-    <div className="text-slate-700 dark:text-slate-100 h-full flex flex-col p-4">
+    <div className="h-full flex flex-col p-4 gap-8 md:gap-12">
 
         <div className="flex flex-col sm:flex-row gap-6 md:gap-0 justify-around">
 
@@ -15,10 +16,12 @@ function Home() {
             <p className="text-2xl sm:text-3xl lg:text-5xl">Shows <span className="text-indigo-600">&</span> Series</p>
           </div>
 
-          <div className='flex items-center justify-center'>
+          <div className='flex items-center justify-center select-none'>
             <img src={theme==="light" ? lightHeroImg : darkHeroImg} className="h-42 w-56 sm:h-56 sm:w-72 rounded-md" alt="Hero Image" />
           </div>
         </div>
+
+        <InputCont/>
     </div>
   )
 }
