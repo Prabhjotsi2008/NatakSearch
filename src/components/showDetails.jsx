@@ -22,9 +22,9 @@ function ShowDetails() {
     <div className="h-full p-4 flex flex-col gap-4 md:gap-8">
 
         <div className="flex justify-between">
-            <button aria-label="Back to Show List Section" onClick={() => (window.history.state?.idx > 0 ? navigate(-1) : navigate("/"))} className="bg-slate-200 dark:bg-slate-800 p-3 rounded-2xl md:rounded-2xl border-slate-400 dark:border-slate-600 border-2 shadow-sm shadow-slate-200 dark:shadow-slate-800 cursor-pointer"><IoIosArrowBack/></button>
+            <button aria-label="Back to Show List Section" onClick={() => (window.history.state?.idx > 0 ? navigate(-1, { viewTransition: true }) : navigate("/", { viewTransition: true }))} className="bg-slate-200 dark:bg-slate-800 p-3 rounded-2xl md:rounded-2xl border-slate-400 dark:border-slate-600 border-2 shadow-sm shadow-slate-200 dark:shadow-slate-800 cursor-pointer transition-colors duration-200 active:scale-95"><IoIosArrowBack/></button>
 
-            <Link aria-label="Go to Home" to="/" className="bg-slate-200 dark:bg-slate-800 p-3 rounded-2xl md:rounded-2xl border-slate-400 dark:border-slate-600 border-2 shadow-sm shadow-slate-200 dark:shadow-slate-800 cursor-pointer text-xl"><LiaHomeSolid/></Link>
+            <Link aria-label="Go to Home" to="/" className="bg-slate-200 dark:bg-slate-800 p-3 rounded-2xl md:rounded-2xl border-slate-400 dark:border-slate-600 border-2 shadow-sm shadow-slate-200 dark:shadow-slate-800 cursor-pointer text-xl transition-colors duration-200 active:scale-95" viewTransition><LiaHomeSolid/></Link>
         </div>
 
         <div className="h-full flex items-center justify-center py-2 sm:px-4 md:px-10 lg:px-20">

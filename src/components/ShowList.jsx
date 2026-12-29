@@ -7,12 +7,12 @@ import ShowCard from "./ShowCard";
 function ShowList() {
     const results = useLoaderData();
 
-    console.log(results);
+    // console.log(results);
 
   return (
     <div className="h-full p-4 flex flex-col gap-4 md:gap-8">
         <div className="flex">
-            <Link aria-label="Back to home" to="/" className="bg-slate-200 dark:bg-slate-800 p-3 rounded-2xl md:rounded-2xl border-slate-400 dark:border-slate-600 border-2 shadow-sm shadow-slate-200 dark:shadow-slate-800 cursor-pointer"><IoIosArrowBack/></Link>
+            <Link aria-label="Back to home" to="/" className="bg-slate-200 dark:bg-slate-800 p-3 rounded-2xl md:rounded-2xl border-slate-400 dark:border-slate-600 border-2 shadow-sm shadow-slate-200 dark:shadow-slate-800 cursor-pointer transition-colors duration-200 active:scale-95" viewTransition><IoIosArrowBack/></Link>
         </div>
 
         <InputCont/>

@@ -17,7 +17,7 @@ function Header(){
             Natak-Search
           </p>
         </div>
-        <button aria-label="Toggle Theme" className="bg-slate-200 dark:bg-slate-800 md:py-1 px-3 rounded-2xl md:rounded-2xl border-slate-400 dark:border-slate-600 border-2 shadow-sm shadow-slate-200 dark:shadow-slate-800 cursor-pointer" onClick={toggler}>
+        <button aria-label="Toggle Theme" className="bg-slate-200 dark:bg-slate-800 md:py-1 px-3 rounded-2xl md:rounded-2xl border-slate-400 dark:border-slate-600 border-2 shadow-sm shadow-slate-200 dark:shadow-slate-800 cursor-pointer transition-colors duration-200 active:scale-95" onClick={toggler}>
           {theme === "light" ? <LuSunMedium/> : <FiMoon/>}
         </button>
       </div>
