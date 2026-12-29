@@ -11,9 +11,9 @@ function Home() {
         <div className="flex flex-col sm:flex-row gap-6 md:gap-0 justify-around">
 
           <div className="sm:text-left flex flex-col gap-2 sm:gap-4 md:gap-6 font-semibold items-center justify-center sm:items-baseline sm:justify-baseline">
-            <p className="text-2xl sm:text-3xl lg:text-5xl">Search <span className="text-indigo-600">&</span> Discover</p>
-            <p className="text-3xl sm:text-4xl lg:text-7xl"><span className="text-indigo-600">TV</span> / <span className="text-indigo-600">OTT</span></p>
-            <p className="text-2xl sm:text-3xl lg:text-5xl">Shows <span className="text-indigo-600">&</span> Series</p>
+            <p className="text-2xl sm:text-3xl lg:text-5xl">Search <span className="text-indigo-700 dark:text-indigo-400">&</span> Discover</p>
+            <p className="text-3xl sm:text-4xl lg:text-7xl"><span className="text-indigo-700 dark:text-indigo-400">TV</span> / <span className="text-indigo-700 dark:text-indigo-400">OTT</span></p>
+            <p className="text-2xl sm:text-3xl lg:text-5xl">Shows <span className="text-indigo-700 dark:text-indigo-400">&</span> Series</p>
           </div>
 
           <div className='flex items-center justify-center select-none'>
