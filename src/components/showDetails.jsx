@@ -28,10 +28,10 @@ function ShowDetails() {
         </div>
 
         <div className="h-full flex items-center justify-center py-2 sm:px-4 md:px-10 lg:px-20">
-            <div className="bg-slate-200 dark:bg-slate-800 p-3 rounded-2xl md:rounded-2xl border-slate-400 dark:border-slate-600 border-2 shadow-sm shadow-slate-200 dark:shadow-slate-800 flex flex-col sm:flex-row gap-2 w-full">
+            <div className="bg-slate-200 dark:bg-slate-800 p-3 rounded-2xl md:rounded-2xl border-slate-400 dark:border-slate-600 border-2 shadow-sm shadow-slate-200 dark:shadow-slate-800 flex flex-col sm:flex-row gap-2 w-full transition-all duration-200">
 
-                <a target="_blank" href={show.officialSite ? show.officialSite : "#"} className="flex items-center justify-center">
-                <img src={imageURL} alt={show.name} className="w-36 h-48 lg:w-48 lg:h-64 xl:w-54 xl:h-72 object-cover rounded-lg md:rounded-xl shadow-sm shadow-slate-200 dark:shadow-slate-800 shrink-0 select-none"/>
+                <a target={show.officialSite ? "_blank" : undefined} rel={show.officialSite ? "noopener noreferrer" : undefined} href={show.officialSite || undefined} className="flex items-center justify-center">
+                    <img src={imageURL} alt={show.name} className="w-36 h-48 lg:w-48 lg:h-64 xl:w-54 xl:h-72 object-cover rounded-lg md:rounded-xl shadow-sm shadow-slate-200 dark:shadow-slate-800 shrink-0 select-none"/>
                 </a>
 
                 <div className="flex flex-col gap-4 md:gap-4 xl:gap-6 w-full md:px-2 lg:px-4">
